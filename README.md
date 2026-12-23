@@ -1,6 +1,6 @@
 # Mohammed Tayeh
 
-I'm a Lead DevOps Engineer in Giza, Egypt. I run the AWS and Kubernetes platform behind Numero eSIM: clusters, GitOps delivery, observability and on-call. Before that I looked after infrastructure at Dreams.sa, Startappz, Nokia, the United Nations (UNICC) and Orange Palestine.
+I'm a Lead DevOps Engineer. I run the AWS and Kubernetes platform behind Numero eSIM: clusters, GitOps delivery, observability and on-call. Before that I looked after infrastructure at Dreams.sa, Startappz, Nokia, the United Nations (UNICC) and Orange Palestine.
 
 [tayeh.me](https://tayeh.me) · [LinkedIn](https://www.linkedin.com/in/mtayeh/) · [Credly](https://www.credly.com/users/tayeh) · [info@tayeh.me](mailto:info@tayeh.me)
 

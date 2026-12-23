@@ -27,4 +27,10 @@ I'm a Lead DevOps Engineer. I run the AWS and Kubernetes platform behind Numero 
 - **Observability:** Prometheus, Grafana, Loki
 - **Code:** Python, Bash, Go, PHP
 
-Certified: Red Hat Certified System Administrator (RHCSA) and GitHub Foundations.
+## Certifications
+
+- [Certified Kubernetes Administrator (CKA)](https://www.credly.com/badges/641718a0-0596-41c6-8acf-120ba03f8ca1), valid until December 2028
+- [Kubernetes and Cloud Native Security Associate (KCSA)](https://www.credly.com/badges/38f5aca2-f9ee-4042-a2c0-476c955aacb2), valid until November 2028
+- [Kubernetes and Cloud Native Associate (KCNA)](https://www.credly.com/badges/c3af5b0e-9c4e-42dd-be4d-82a9a1b27089), valid until December 2028
+- [Red Hat Certified System Administrator (RHCSA)](https://www.credly.com/badges/6cc29124-da92-492b-b63b-ad70c772ae8f), valid until June 2028
+- [GitHub Foundations](https://www.credly.com/badges/653ceb86-7c61-410f-ad81-7f097b93078e)

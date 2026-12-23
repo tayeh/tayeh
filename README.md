@@ -16,7 +16,6 @@ I'm a Lead DevOps Engineer. I run the AWS and Kubernetes platform behind Numero 
 - **[podman-compose](https://github.com/containers/podman-compose)**: I added the [`images`](https://github.com/containers/podman-compose/pull/716), [`stats`](https://github.com/containers/podman-compose/pull/526), [`kill`](https://github.com/containers/podman-compose/pull/524), and [`pause` / `unpause`](https://github.com/containers/podman-compose/pull/514) commands.
 - **[Casdoor](https://github.com/casdoor/casdoor/pull/4380)**: emails are now normalized to lowercase, so one person can't end up with two accounts.
 - **[Element Call](https://github.com/element-hq/element-call/pull/3476)**: a Caddy configuration example for people hosting it themselves.
-- **[Gaza Professionals](https://github.com/tayeh/gaza-professionals)**: a directory I maintain that connects people and companies in Gaza with work around the world.
 - **[laravel_web_stack](https://github.com/tayeh/laravel_web_stack)**: my Ansible role for setting up a server to host Laravel apps.
 
 ## What I work with

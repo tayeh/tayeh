@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 354" width="640" height="354" role="img" aria-labelledby="t">
+<title id="t">Career of Mohammed Tayeh as a git graph</title>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.co{font-size:18px;font-weight:600;fill:#1f2328}
+.ro,.yr{font-size:15px;fill:#5c6672}
+.yr{text-anchor:end}
+path{fill:none;stroke-width:3;stroke-linecap:round}
+</style>
+<path stroke="#1f4e9c" d="M16 320 C16 291.0 46 291.0 46 262 V88 C46 59.0 16 59.0 16 30"/>
+<path stroke="#0f7a45" d="M16 320 V30"/>
+<circle cx="16" cy="30" r="7" fill="#0f7a45" stroke="#0f7a45" stroke-width="3"/>
+<text class="co" x="78" y="31">Numero eSIM</text>
+<text class="ro" x="78" y="52">Lead DevOps Engineer</text>
+<text class="yr" x="636" y="31">2025 - now</text>
+<circle cx="16" cy="88" r="7" fill="#ffffff" stroke="#0f7a45" stroke-width="3"/>
+<text class="co" x="78" y="89">Startappz</text>
+<text class="ro" x="78" y="110">Senior DevOps Engineer</text>
+<text class="yr" x="636" y="89">2022 - 2024</text>
+<circle cx="16" cy="146" r="7" fill="#ffffff" stroke="#0f7a45" stroke-width="3"/>
+<text class="co" x="78" y="147">Nokia</text>
+<text class="ro" x="78" y="168">DevOps and R&amp;D Engineer</text>
+<text class="yr" x="636" y="147">2021 - 2022</text>
+<circle cx="16" cy="204" r="7" fill="#ffffff" stroke="#0f7a45" stroke-width="3"/>
+<text class="co" x="78" y="205">United Nations (UNICC)</text>
+<text class="ro" x="78" y="226">AWS Cloud Administrator</text>
+<text class="yr" x="636" y="205">2021</text>
+<circle cx="46" cy="262" r="7" fill="#ffffff" stroke="#1f4e9c" stroke-width="3"/>
+<text class="co" x="78" y="263">Dreams.sa</text>
+<text class="ro" x="78" y="284">Senior DevOps Engineer, part-time</text>
+<text class="yr" x="636" y="263">2019 - 2025</text>
+<circle cx="16" cy="320" r="7" fill="#ffffff" stroke="#0f7a45" stroke-width="3"/>
+<text class="co" x="78" y="321">Orange Palestine</text>
+<text class="ro" x="78" y="342">Lead Linux Systems Engineer</text>
+<text class="yr" x="636" y="321">2017 - 2019</text>
+</svg>
